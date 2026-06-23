@@ -9,7 +9,7 @@
     "@theia/workspace": "1.69.0",
     "openai": "^6.3.0",
     "tslib": "^2.6.2",
-    "undici": "^7.16.0"
+    "undici": "^7.28.0"
   },
   "publishConfig": {
     "access": "public"
