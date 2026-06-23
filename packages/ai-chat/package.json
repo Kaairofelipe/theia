@@ -3,7 +3,7 @@
   "version": "1.69.0",
   "description": "Theia - AI Chat Extension",
   "dependencies": {
-    "@theia/ai-core": "1.69.0",
+    "@theia/ai-core": "1.72.3",
     "@theia/core": "1.69.0",
     "@theia/editor": "1.69.0",
     "@theia/file-search": "1.69.0",
