@@ -6,7 +6,6 @@
   "typings": "lib/common/index.d.ts",
   "dependencies": {
     "@babel/runtime": "^7.10.0",
-    "@parcel/watcher": "^2.5.0",
     "@lumino/algorithm": "^2.0.4",
     "@lumino/commands": "^2.3.3",
     "@lumino/coreutils": "^2.2.2",
@@ -17,6 +16,7 @@
     "@lumino/signaling": "^2.1.5",
     "@lumino/virtualdom": "^2.0.4",
     "@lumino/widgets": "2.7.5",
+    "@parcel/watcher": "^2.5.0",
     "@theia/application-package": "1.69.0",
     "@theia/request": "1.69.0",
     "@types/body-parser": "^1.16.4",
@@ -73,7 +73,7 @@
     "uuid": "^9.0.1",
     "vscode-languageserver-protocol": "^3.17.2",
     "vscode-uri": "^2.1.1",
-    "ws": "^8.17.1",
+    "ws": "^8.21.0",
     "yargs": "^15.3.1"
   },
   "peerDependencies": {
