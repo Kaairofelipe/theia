@@ -4,7 +4,7 @@
   "description": "Theia - MCP Integration",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.25.1",
-    "@theia/ai-core": "1.69.0",
+    "@theia/ai-core": "1.73.0",
     "@theia/core": "1.69.0",
     "@theia/workspace": "1.69.0"
   },
