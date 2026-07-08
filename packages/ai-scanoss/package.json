@@ -3,9 +3,9 @@
   "version": "1.69.0",
   "description": "Theia - SCANOSS AI Integration",
   "dependencies": {
-    "@theia/ai-chat": "1.69.0",
-    "@theia/ai-chat-ui": "1.69.0",
-    "@theia/ai-core": "1.69.0",
+    "@theia/ai-chat": "1.73.1",
+    "@theia/ai-chat-ui": "1.71.0",
+    "@theia/ai-core": "1.73.1",
     "@theia/core": "1.69.0",
     "@theia/monaco": "1.69.0",
     "@theia/monaco-editor-core": "1.96.302",

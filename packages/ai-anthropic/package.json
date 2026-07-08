@@ -4,7 +4,7 @@
   "description": "Theia - Anthropic Integration",
   "dependencies": {
     "@anthropic-ai/sdk": "^0.65.0",
-    "@theia/ai-core": "1.69.0",
+    "@theia/ai-core": "1.73.1",
     "@theia/core": "1.69.0",
     "undici": "^7.16.0"
   },
