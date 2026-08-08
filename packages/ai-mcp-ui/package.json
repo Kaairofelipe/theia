@@ -3,7 +3,7 @@
   "version": "1.69.0",
   "description": "Theia - MCP UI Integration",
   "dependencies": {
-    "@theia/ai-core": "1.69.0",
+    "@theia/ai-core": "1.71.0",
     "@theia/ai-mcp": "1.69.0",
     "@theia/core": "1.69.0"
   },
